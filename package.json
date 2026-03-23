@@ -1,0 +1,16 @@
+{
+    "name": "ai-content-toolkit",
+    "version": "1.0.0",
+    "description": "Gutenberg sidebar plugin integrating OpenAI API for meta descriptions, tag suggestions, and post summaries.",
+    "author": "R Saravanan",
+    "license": "GPL-2.0-or-later",
+    "main": "build/index.js",
+    "scripts": {
+        "build": "wp-scripts build",
+        "start": "wp-scripts start"
+    },
+    "devDependencies": {
+        "@babel/runtime": "^7.29.2",
+        "@wordpress/scripts": "^28.0.0"
+    }
+}

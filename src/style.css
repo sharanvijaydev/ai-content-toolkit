@@ -1,0 +1,98 @@
+/**
+ * AI Content Toolkit — Editor Sidebar Styles
+ */
+
+/* Header banner */
+.aict-header {
+    padding: 14px 16px;
+    background: linear-gradient( 135deg, #1e3a5f 0%, #2563eb 100% );
+    color: #fff;
+    margin: -1px -1px 0;
+}
+.aict-header p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* Hint text below panel titles */
+.aict-hint {
+    color: #757575;
+    font-size: 12px;
+    margin: 0 0 12px;
+}
+
+/* Full-width primary buttons */
+.aict-btn {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+.aict-btn .components-spinner {
+    margin-right: 8px;
+}
+
+/* Notice spacing */
+.aict-notice {
+    margin: 8px 0 !important;
+}
+
+/* Result card */
+.aict-result {
+    margin-top: 12px;
+    padding: 12px;
+    background: #f8f9fa;
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+}
+.aict-result textarea {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+
+/* Meta-description footer (char count + copy) */
+.aict-result-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+.aict-chars {
+    font-size: 12px;
+    color: #757575;
+}
+.aict-chars.aict-over {
+    color: #d63638;
+    font-weight: 600;
+}
+
+/* Copy button */
+.aict-copy {
+    margin-top: 8px;
+}
+
+/* Tags cloud */
+.aict-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+.aict-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #2563eb;
+    color: #fff;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+/* Button group (summary panel) */
+.aict-btn-group {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+.aict-apply {
+    flex: 1;
+}
